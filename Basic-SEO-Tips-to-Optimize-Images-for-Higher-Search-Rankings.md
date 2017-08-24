@@ -30,6 +30,7 @@ You should always avoid having your browser resize a larger image into a smaller
 You should always use an image editing program to edit the image into the size you want. Then take the resized image and upload it.
 
 **4. Optimizing Image Captions**
+
 At the current time, there is no clear relationship between image captions and search engine rankings for which I am aware. However, bounce rates are considered.
 
 What is a bounce rate?
