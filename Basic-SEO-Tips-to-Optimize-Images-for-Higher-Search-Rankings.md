@@ -12,7 +12,7 @@ Image alt text is the means by which search engines can interpret the subject fo
 
 **2. Optimizing File Names**
 
-Prior to uploading an image, you have to select a filename if you are working on a car title loan company then you can create image name like [car title loan](http://www.cartitleloanscalifornia.com/) company. You should choose one that is descriptive – ideally a term that you hope to get that image ranked for. Doing so will help your search engine ranking.
+Prior to uploading an image, you have to select a filename, like if you are working for a car title loan company then you can create an image name like [car title loan](http://www.cartitleloanscalifornia.com/) company. You should choose one that is descriptive – ideally a term that you hope to get that image ranked for. Doing so will help your search engine ranking.
 
 To test this out, try to perform an image search. Then look at the images that are ranked. You should notice that they usually contain the keyword you used in the the search in their filename.
 
