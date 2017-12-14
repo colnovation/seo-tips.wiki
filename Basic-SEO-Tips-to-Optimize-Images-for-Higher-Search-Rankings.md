@@ -2,7 +2,7 @@ Some people may not be aware that web page images can bring in an immense amount
 
 To take advantage of this gold mine of new web traffic, you have to know how to optimize your images. Fortunately, it is very simple to do once you learn how to do it.
 
-If you spend a lot of time writing the perfect blog post, don’t let go of the opportunity for optimizing your images and maximizing the search engine boost you will receive. As a [SEO expert](https://egemarketing.ca/), all of the tips I have suggested here can be accomplished in no more than a few minutes, and at times, they can really be the thing that makes the difference.
+If you spend a lot of time writing the perfect blog post, don’t let go of the opportunity for optimizing your images and maximizing the search engine boost you will receive. As a SEO expert, all of the tips I have suggested here can be accomplished in no more than a few minutes, and at times, they can really be the thing that makes the difference.
 
 **1. Optimizing Images with Alt Text**
 
@@ -12,7 +12,7 @@ Image alt text is the means by which search engines can interpret the subject fo
 
 **2. Optimizing File Names**
 
-Prior to uploading an image, you have to select a filename. You should choose one that is descriptive – ideally a term that you hope to get that image ranked for. Doing so will help your search engine ranking.
+Prior to uploading an image, you have to select a filename if you are working on a car title loan company then you can create image name like [car title loan](http://www.cartitleloanscalifornia.com/) company. You should choose one that is descriptive – ideally a term that you hope to get that image ranked for. Doing so will help your search engine ranking.
 
 To test this out, try to perform an image search. Then look at the images that are ranked. You should notice that they usually contain the keyword you used in the the search in their filename.
 
